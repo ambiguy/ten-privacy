@@ -1,0 +1,421 @@
+<title>TEN Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+
+<style>
+  :root {
+    --ground:  #FAFAF8;
+    --surface: #FFFFFF;
+    --sunk:    #F2F2ED;
+    --ink:     #16181C;
+    --muted:   #5C6068;
+    --faint:   #85898F;
+    --accent:  #1C7A4C;
+    --accent-soft: #E7F1EA;
+    --rule:    #E3E3DC;
+    --shadow:  0 1px 2px rgba(20, 26, 22, .05), 0 8px 24px rgba(20, 26, 22, .05);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:  #101114;
+      --surface: #191B1F;
+      --sunk:    #15171A;
+      --ink:     #ECEDEF;
+      --muted:   #A0A5AC;
+      --faint:   #7C818A;
+      --accent:  #6FE39B;
+      --accent-soft: #172A20;
+      --rule:    #2A2E34;
+      --shadow:  none;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground:  #101114;
+    --surface: #191B1F;
+    --sunk:    #15171A;
+    --ink:     #ECEDEF;
+    --muted:   #A0A5AC;
+    --faint:   #7C818A;
+    --accent:  #6FE39B;
+    --accent-soft: #172A20;
+    --rule:    #2A2E34;
+    --shadow:  none;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3.25rem;
+  }
+
+  /* ---- Masthead ---- */
+
+  header { display: flex; flex-direction: column; gap: .9rem; }
+
+  .wordmark {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 600;
+    font-size: .82rem;
+    letter-spacing: .22em;
+    color: var(--accent);
+  }
+
+  h1 {
+    font-family: Newsreader, ui-serif, Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(2.3rem, 6vw, 3.1rem);
+    line-height: 1.1;
+    letter-spacing: -.015em;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  .standfirst {
+    font-family: Newsreader, ui-serif, Georgia, serif;
+    font-size: 1.24rem;
+    line-height: 1.55;
+    color: var(--muted);
+    margin: 0;
+    max-width: 34rem;
+  }
+
+  .updated {
+    font-size: .84rem;
+    color: var(--faint);
+    letter-spacing: .02em;
+  }
+
+  /* ---- The split: what stays, what leaves ---- */
+  /* The organising idea of the whole document. Everyone opening a privacy
+     policy is asking one question, so it answers that first and structurally. */
+
+  .split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1rem;
+  }
+
+  .panel {
+    background: var(--surface);
+    border-radius: 14px;
+    padding: 1.6rem 1.5rem;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: .9rem;
+  }
+
+  .panel--stays { border-top: 3px solid var(--accent); }
+  .panel--leaves { border-top: 3px solid var(--faint); }
+
+  .panel h2 {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0;
+  }
+
+  .panel p.lead {
+    font-family: Newsreader, ui-serif, Georgia, serif;
+    font-size: 1.3rem;
+    line-height: 1.35;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .panel ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    font-size: .95rem;
+    color: var(--muted);
+  }
+
+  .panel li { padding-left: 1.05rem; position: relative; }
+  .panel li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .62em;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .panel--leaves li::before { background: var(--faint); }
+
+  /* ---- Body sections ---- */
+
+  section { display: flex; flex-direction: column; gap: .85rem; }
+
+  h3 {
+    font-family: Newsreader, ui-serif, Georgia, serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    margin: 0;
+    letter-spacing: -.01em;
+    text-wrap: balance;
+  }
+
+  p { margin: 0; max-width: 38rem; }
+
+  section ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: .55rem;
+    max-width: 38rem;
+    color: var(--muted);
+  }
+
+  li::marker { color: var(--faint); }
+
+  strong { font-weight: 600; color: var(--ink); }
+
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .rule { height: 1px; background: var(--rule); border: 0; margin: 0; }
+
+  .note {
+    background: var(--sunk);
+    border-radius: 12px;
+    padding: 1.15rem 1.3rem;
+    font-size: .95rem;
+    color: var(--muted);
+    max-width: none;
+  }
+
+  .contact {
+    background: var(--accent-soft);
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+  }
+
+  .contact h3 { font-size: 1.25rem; }
+
+  footer {
+    font-size: .85rem;
+    color: var(--faint);
+    border-top: 1px solid var(--rule);
+    padding-top: 1.5rem;
+  }
+</style>
+
+<div class="page">
+
+  <header>
+    <div class="wordmark">TEN</div>
+    <h1>Privacy Policy</h1>
+    <p class="standfirst">
+      TEN is a personal training and nutrition app. It runs on your phone, it has no
+      accounts, and there is no server behind it collecting anything about you.
+    </p>
+    <div class="updated">Last updated 26 August 2026</div>
+  </header>
+
+  <div class="split">
+    <div class="panel panel--stays">
+      <h2>Stays on your phone</h2>
+      <p class="lead">Effectively everything.</p>
+      <ul>
+        <li>Your profile — name, date of birth, sex, height, weight, goals</li>
+        <li>Every meal, food item and daily log</li>
+        <li>Weight history and body measurements</li>
+        <li>Physique photos</li>
+        <li>Bloodwork you upload, and the results read from it</li>
+        <li>Weekly check-ins and how you said you felt</li>
+        <li>Your conversations with the coach</li>
+        <li>Saved meals and logged lifts</li>
+        <li>Health and wearable data read from Apple Health</li>
+      </ul>
+    </div>
+
+    <div class="panel panel--leaves">
+      <h2>Leaves your phone</h2>
+      <p class="lead">Four services, each for one job.</p>
+      <ul>
+        <li><strong>Anthropic</strong> — meal photos, physique photos, bloodwork pages and coach messages, so they can be analysed</li>
+        <li><strong>USDA FoodData Central</strong> — the name of a food you search for</li>
+        <li><strong>Open Food Facts</strong> — a barcode you scan</li>
+        <li><strong>WHOOP or Oura</strong> — only if you connect them, and only to fetch your own data back</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <section>
+    <h3>There is no TEN server</h3>
+    <p>
+      This is worth stating plainly, because most apps cannot say it. TEN has no backend.
+      There is no account to create, no password, and no database anywhere holding your
+      information. Everything the app knows about you is stored in the app's own storage
+      on your device, and nothing syncs to anywhere I control — because there is nowhere
+      for it to sync to.
+    </p>
+    <p>
+      The practical consequence: <strong>if you delete the app, the data is gone.</strong>
+      There is no copy to recover and no way for anyone, including me, to retrieve it.
+    </p>
+  </section>
+
+  <section>
+    <h3>What goes to Anthropic, and why</h3>
+    <p>
+      TEN uses Anthropic's Claude API for the parts that need to interpret something —
+      identifying the food in a photograph, reading a physique scan, extracting values
+      from a lab report, and writing the coach's replies.
+    </p>
+    <p>
+      When you use one of those features, the relevant content is sent to Anthropic's API
+      over an encrypted connection: the photograph, the document pages, or the message you
+      typed along with the numbers TEN computed for that decision. Handling of that data is
+      governed by
+      <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a>
+      and their API terms.
+    </p>
+    <div class="note">
+      Bloodwork is the most sensitive thing TEN handles. Uploading a lab report means the
+      pages of that report are sent to Anthropic to be read. If you would rather that did
+      not happen, do not use the bloodwork feature — every other part of the app works
+      without it.
+    </div>
+  </section>
+
+  <section>
+    <h3>Apple Health</h3>
+    <p>
+      With your permission, TEN reads steps, active energy, exercise minutes, sleep and its
+      stages, resting heart rate, heart rate variability, respiratory rate, VO2 max, body
+      weight, body fat and your workouts. It writes back the nutrition, water, weight and
+      body fat you log, so the rest of your health data stays complete.
+    </p>
+    <p>
+      All of this happens on the device. Health data is never sent to Anthropic or anywhere
+      else. You can revoke access at any time in the iOS Health app, and you can grant or
+      deny each category separately.
+    </p>
+  </section>
+
+  <section>
+    <h3>WHOOP and Oura</h3>
+    <p>
+      If you connect WHOOP or Oura, TEN talks to their API directly from your phone to
+      retrieve your own recovery, sleep and strain data. Nothing is routed through any
+      intermediary. Your access tokens are held in the iOS Keychain, which is encrypted by
+      the system and not readable by other apps.
+    </p>
+    <p>
+      Disconnecting from inside TEN deletes those tokens from your phone. You can also
+      revoke TEN's access from your WHOOP or Oura account at any time, which stops it
+      regardless of what the app does.
+    </p>
+  </section>
+
+  <section>
+    <h3>What never happens</h3>
+    <ul>
+      <li>No analytics, telemetry, crash reporting or usage tracking of any kind</li>
+      <li>No advertising, and no advertising identifiers</li>
+      <li>No selling, renting or sharing of your information with anyone</li>
+      <li>No third-party SDKs collecting data in the background</li>
+      <li>No location tracking</li>
+      <li>No contact list, photo library or microphone access beyond the photos you deliberately take or choose</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>Your API keys</h3>
+    <p>
+      TEN asks you to supply your own Anthropic API key, and your own WHOOP or Oura
+      credentials if you connect them. These are stored in the iOS Keychain on your device
+      and are used only to talk to those services on your behalf. They are never
+      transmitted anywhere else and I never see them.
+    </p>
+  </section>
+
+  <section>
+    <h3>Deleting your data</h3>
+    <p>
+      Delete the app and everything goes with it. Individual items — meals, weigh-ins,
+      photos, bloodwork panels, saved meals, conversations — can be deleted inside the app
+      at any time. Because there is no server, there is nothing left behind to request the
+      deletion of.
+    </p>
+  </section>
+
+  <section>
+    <h3>Children</h3>
+    <p>
+      TEN is not intended for anyone under 16, and it is not designed or marketed for
+      children. It calculates calorie targets and body composition estimates, which are not
+      appropriate for a growing adolescent without medical supervision.
+    </p>
+  </section>
+
+  <section>
+    <h3>Not medical advice</h3>
+    <p>
+      TEN provides general nutrition and training information. It is not a medical device,
+      it does not diagnose or treat anything, and nothing it says is medical advice. That
+      applies particularly to its handling of bloodwork and supplements: those features
+      exist to help you prepare for a conversation with a doctor, not to replace one. Always
+      consult a qualified medical professional before changing your diet, starting a
+      supplement, or acting on any lab result.
+    </p>
+  </section>
+
+  <section>
+    <h3>Changes</h3>
+    <p>
+      If this policy changes, the date at the top of this page changes with it. Since the
+      app has no server and no mailing list, this page is the only place it will be
+      announced.
+    </p>
+  </section>
+
+  <div class="contact">
+    <h3>Questions</h3>
+    <p>Email <a href="mailto:REPLACE-WITH-YOUR-EMAIL">REPLACE-WITH-YOUR-EMAIL</a>.</p>
+  </div>
+
+  <footer>
+    TEN is an independent personal project. It is not affiliated with, endorsed by, or
+    connected to WHOOP, Oura, Garmin, Apple or Anthropic.
+  </footer>
+
+</div>
